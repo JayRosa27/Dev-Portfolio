@@ -4,6 +4,11 @@
     border: 0;
 }
 
+html,
+body {
+    overscroll-behavior: none;
+}
+
 body {
     background-color: transparent;
     color: white;
@@ -339,6 +344,81 @@ h2 {
     font-size: 20px;
 }
 
+.milo-container {
+    position: fixed;
+    bottom: -20px;
+    right: 20px;
+    width: 150px;
+    z-index: 10;
+}
+
+.milo {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+.milo-toggle {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+}
+
+.milo-label {
+    display: block;
+    cursor: pointer;
+}
+
+.milo-bubble {
+    display: none;
+    position: absolute;
+    bottom: calc(100% + 15px);
+    right: 0;
+    width: 150px;
+    padding: 15px;
+    background: white;
+    color: #090f22;
+    border-radius: 40px;
+    text-align: center;
+    font-size: 14px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+}
+
+.milo-toggle:checked ~ .milo-bubble {
+    display: block;
+}
+
+.milo-toggle:focus-visible + .milo-label {
+    outline: 2px solid crimson;
+    outline-offset: 4px;
+    border-radius: 8px;
+}
+
+/* Thought cloud dots */
+.milo-bubble::before,
+.milo-bubble::after {
+    content: "";
+    position: absolute;
+    background: white;
+    border-radius: 50%;
+}
+
+.milo-bubble::before {
+    width: 14px;
+    height: 14px;
+    bottom: -18px;
+    right: 35px;
+}
+
+.milo-bubble::after {
+    width: 8px;
+    height: 8px;
+    bottom: -30px;
+    right: 28px;
+}
 
 
 
@@ -395,4 +475,10 @@ h2 {
     .contact-right {
         order: -1;
     }
+
+    .milo {
+    width: 90px;
+    right: 10px;
+    bottom: -12px;
+}
 }
