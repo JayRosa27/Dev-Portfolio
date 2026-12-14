@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Databases Narrative</title>
+</head>
+<body>
+<a href="index.html" class="home-icon" aria-label="Home">Jay Rosales.</a>
+
+<div class="nav">        
+    <nav class="navbar">
+        <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="capstone.html">Capstone</a></li>
+            <li><a href="projects.html">Projects</a></li>            
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+<section class="enhancement-card">
+    
+    <h2>Databases</h2>
+
+    <div class="tech-stack">
+        <span>SQLite</span>
+        <span>SQL</span>
+        <span>Database Migration</span>
+        <span>Composite Indexing</span>
+        <span>Query Optimization</span>
+    </div>
+
+    <p>
+        This enhancement focused on improving data integrity,
+        database efficiency, and the preservation of existing
+        user information through non-destructive migration,
+        standardized date storage, and composite indexing.
+    </p>
+
+    <details class="narrative">
+        <summary>Read Full Narrative</summary>
+
+        <div class="narrative-content">
+
+    <h3>Artifact Description</h3>
+
+    <p>
+        The artifact I selected for the Databases category is a Weight Tracking Mobile Application that I originally developed in February 2026 during CS 360, Mobile Architecture and Programming, at Southern New Hampshire University. The application was developed using Java, XML, SQLite, and Android Studio. The original application utilized SQLite as its relational database management system to store user account information, individual weight measurements, measurement dates, and personal weight goals.
+    </p>
+
+    <p>
+        During my Computer Science Capstone, I revisited the application's database implementation to improve data integrity, information retrieval, maintainability, and the preservation of existing user information. These enhancements included implementing a non-destructive database migration, introducing a standardized date representation, creating a composite database index, and incorporating database-level date-range filtering.
+    </p>
+
+    <h3>Justification for Inclusion</h3>
+
+    <p>
+        I selected this artifact for the Databases category because it provided me with an opportunity to demonstrate my understanding of relational database management and the importance of maintaining accurate, reliable, and secure information throughout an application's lifecycle.
+    </p>
+
+    <p>
+        When I revisited the original database implementation, I began questioning how effectively the application would store and maintain user information over time. One of my biggest concerns arose when I realized that the original database upgrade process could permanently delete existing user information. I recognized that this was a significant limitation that needed to be addressed, especially considering the personal nature of the information being stored within the application.
+    </p>
+
+    <p>
+        The application is responsible for maintaining information such as email addresses, password hashes, weight measurements, measurement dates, and personal weight goals. I wanted to ensure that users could continue accessing their historical information as the application evolved while maintaining their individual preferences and protecting their privacy.
+    </p>
+
+    <p>
+        One of the most significant enhancements involved redesigning the database upgrade process. The original implementation removed and recreated existing database tables whenever a database upgrade occurred. To address this limitation, I implemented a non-destructive database migration designed to modify the existing database structure while preserving previously stored information during the supported upgrade.
+    </p>
+
+    <p>
+        I also introduced a standardized date representation to improve chronological sorting and date-range filtering. Additionally, I implemented a composite database index using the user identification number and standardized measurement date to support more efficient retrieval of user-specific weight measurements.
+    </p>
+
+    <p>
+        These enhancements demonstrate my ability to apply relational database concepts, SQL, database migration techniques, composite indexing, parameterized queries, and data integrity principles. They also demonstrate my ability to identify potential weaknesses within an existing database design and develop solutions that support the application's long-term reliability and maintainability.
+    </p>
+
+    <h3>Reflection on the Enhancement Process</h3>
+
+    <p>
+        One of the most meaningful aspects of completing this enhancement was recognizing how much my professional background in healthcare has influenced my perspective on software development. Throughout the past several years of working in pharmacy, I have become accustomed to handling sensitive patient information and understanding the importance of maintaining confidentiality, accuracy, and privacy. The privacy principles associated with the Health Insurance Portability and Accountability Act (HIPAA) were among the first things that came to mind when I began evaluating how my application stored and accessed personal information.
+    </p>
+
+    <p>
+        Although this application was developed for academic purposes, my professional experience encouraged me to approach the development process with a greater awareness of privacy and security. I began considering how information was being stored, who could access it, how it could be protected, and what would happen to existing information when the application received an update. This experience reinforced the importance of developing a security mindset and considering potential vulnerabilities throughout the software development lifecycle.
+    </p>
+
+    <p>
+        Before completing this enhancement, I had a foundational understanding of how databases stored and retrieved information, along with the purpose of database indexes. However, I wanted to develop a deeper understanding of how information was organized and how different data representations could affect the efficiency and accuracy of database operations. I revisited concepts from previous coursework and supplemented my understanding by watching educational videos and reviewing database concepts independently.
+    </p>
+
+    <p>
+        One concept that particularly interested me was how databases compare and organize information stored as strings. Although it appeared to be a relatively simple concept, understanding how text is compared helped me recognize why the original date representation created limitations when performing chronological comparisons. It was one of those moments when a concept that initially seemed complicated became much clearer once I understood the reasoning behind it.
+    </p>
+
+    <p>
+        One of the most challenging aspects of this enhancement was converting existing dates into a standardized format while preserving previously recorded information. The original application stored dates using the MM/DD/YYYY format, which was familiar and understandable to users. However, this format created challenges when attempting to sort dates chronologically within SQLite, particularly when measurements spanned multiple years.
+    </p>
+
+    <p>
+        To address this issue, I introduced a separate database column that stored dates using the YYYY-MM-DD format. This allowed the database to perform chronological comparisons more effectively while retaining the original measurement dates. I also implemented a process that retrieved existing records, converted valid dates into the standardized format, and updated their corresponding database entries.
+    </p>
+
+    <p>
+        Preserving existing information throughout this process was particularly important to me because I considered how frustrating it would be for a user to lose months or years of progress simply because an application received an update. This experience taught me the importance of considering backward compatibility and planning for future database modifications during the initial stages of software development.
+    </p>
+
+    <p>
+        I also developed a greater understanding of database indexing and query optimization. Creating a composite index required me to evaluate how information was being accessed and which database columns were frequently used together. I learned that although indexes can improve information retrieval, they also introduce additional storage requirements and maintenance responsibilities when information is inserted, modified, or deleted.
+    </p>
+
+    <p>
+        The feedback I received from my instructor recognized my implementation of non-destructive database migration, composite indexing, and date-range filtering. My instructor also acknowledged that my documented testing supported the functionality of the enhanced dashboard. Additionally, he recommended maintaining a single authoritative date representation and completing controlled migration testing to verify that existing user accounts, weight measurements, and personal goals remain intact.
+    </p>
+
+    <p>
+        After reviewing this feedback, I recognized the potential limitations associated with maintaining two separate representations of the same date. Although my implementation allowed me to preserve the original measurement dates while introducing a standardized format for database operations, maintaining multiple representations could potentially introduce inconsistencies if both values were not updated correctly.
+    </p>
+
+    <p>
+        This feedback encouraged me to reconsider how dates could be managed more efficiently. A future improvement would involve storing a single standardized date within the database and converting it into a user-friendly format when displaying information through the application's interface. This approach would reduce unnecessary duplication and establish a single source of truth for measurement dates.
+    </p>
+
+    <p>
+        I also recognized the importance of conducting controlled migration testing. Although I implemented a migration designed to preserve existing information, additional testing would allow me to verify that user accounts, historical measurements, and personal weight goals remain accurate and accessible after a database upgrade. I incorporated these recommendations into my evaluation of the application's current limitations and future development plans.
+    </p>
+
+    <p>
+        Overall, this enhancement changed the way I approach database design. I became more aware of how decisions made during the initial development process can affect an application's future performance, reliability, security, and scalability.
+    </p>
+
+    <h3>Future Development</h3>
+
+    <p>
+        One of my long-term goals for this application is to transition from a locally stored SQLite database to a cloud-based architecture using Amazon Web Services (AWS). Throughout my computer science program, I gained experience working with cloud computing technologies such as AWS Lambda, Amazon API Gateway, Amazon DynamoDB, and Amazon S3.
+    </p>
+
+    <p>
+        I would love to build upon that experience by developing a cloud-based version of my Weight Tracking Application that allows users to securely access their information across multiple devices. This would provide users with greater flexibility and allow them to maintain their historical information when transitioning between devices.
+    </p>
+
+    <p>
+        Expanding this application into a cloud-based environment would provide me with an opportunity to further develop my skills in database management, full-stack development, cloud computing, authentication, API development, and cybersecurity.
+    </p>
+
+    <p>
+        I am particularly interested in continuing to develop this application because it combines my professional background in healthcare with my growing interest in software engineering and emerging technologies. Continuing this project beyond my academic requirements would allow me to gain additional hands-on experience while challenging myself to become a more knowledgeable and well-rounded software engineer.
+    </p>
+
+    <h3>Course Outcomes</h3>
+
+    <p>
+        Through this enhancement, I believe I fully demonstrated
+        <strong>Course Outcome Three</strong>
+        by evaluating existing database limitations, identifying potential design flaws, and developing computing solutions that addressed data preservation, information retrieval, and database efficiency. I also considered the trade-offs associated with database indexing, storage requirements, data representation, and maintainability.
+    </p>
+
+    <p>
+        I believe I fully demonstrated
+        <strong>Course Outcome Four</strong>
+        by applying appropriate database management techniques and development tools, including SQLite, SQL, database migration, composite indexing, and date-range filtering, to improve the application's functionality and reliability.
+    </p>
+
+    <p>
+        I also made significant progress toward
+        <strong>Course Outcome Five</strong>
+        by developing a greater awareness of potential vulnerabilities, data loss, privacy concerns, and the importance of protecting sensitive user information. My professional healthcare experience influenced the way I approached database development and encouraged me to consider security and privacy throughout the enhancement process. Additional security testing, authentication improvements, and migration verification would allow me to further demonstrate this outcome.
+    </p>
+
+    <p>
+        I partially demonstrated
+        <strong>Course Outcome Two</strong>
+        through the documentation of database modifications, testing procedures, and the communication of technical decisions and their potential limitations.
+    </p>
+
+    <p>
+        Although incorporating constructive feedback allowed me to consider another individual's perspective and evaluate alternative solutions, <strong>Course Outcome One</strong>
+        was not fully demonstrated through this individual enhancement. My professional experiences collaborating with interdisciplinary healthcare teams and my academic experiences with software development methodologies further support this outcome within my professional self-assessment.
+    </p>
+
+</div>
+    </details>
+    <a href="capstone.html" class="capstone-button">← Return to Capstone Project</a>
+
+</section>
+    
+</body>
+</html>

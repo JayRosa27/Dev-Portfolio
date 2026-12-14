@@ -1,7 +1,24 @@
+/* Theme and base styles */
+
+:root {
+    --font-body: Arial, Helvetica, sans-serif;
+    --font-mono: "Courier New", monospace;
+    --color-text: white;
+    --color-accent: #C398FB;
+    --color-panel: rgba(28, 16, 45, 0.85);
+    --color-card: rgba(28, 16, 45, 0.85);
+    --radius-card: 8px;
+    --gap-grid: 20px;
+}
+
 * {
     margin: 0;
     padding: 0;
     border: 0;
+}
+
+html {
+    scrollbar-gutter: stable;
 }
 
 html,
@@ -10,79 +27,20 @@ body {
 }
 
 body {
-    background-color: transparent;
-    color: white;
-    background-image: linear-gradient(rgba(5, 7, 22, 0.65), rgba(5, 7, 22, 0.65)),
-    url("../images/stars.jpg");
-
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
-    min-height: 100vh;
-    font-family: Arial, Helvetica, sans-serif;
     display: flex;
     flex-direction: column;
     align-items: center;
+    color: var(--color-text);
+    font-family: var(--font-body);
+    background-image:
+        linear-gradient(rgba(5, 7, 22, 0.6), rgba(5, 7, 22, 0.6)),
+        url("../images/stars.jpg");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    min-height: 100vh;
 }
-
-.nav {
-    display: flex;
-    width: 80%;
-    padding: 1rem;
-}
-
-.navbar a {
-    color: white;
-    text-decoration: none;
-    font-family: 'Courier New', monospace;
-}
-
-.main-container {
-    color: white;
-    display: flex;
-    flex-direction: column; 
-    border-radius: 8px;
-    padding: 1rem;
-    top: 1rem;
-    width: 80%;
-}
-
-
-.home-icon {
-    display: inline-block;
-    color: crimson;
-    position: absolute;
-    top: 2rem;
-    left: 2rem;
-    font-size: 24px;
-    font-weight: 900;
-    text-decoration: none;
-    transition: transform 0.3s ease, color 0.3s ease;
-}
-
-.home-icon:hover {
-    color: white;
-    transform: rotate(-10deg) scale(1.2);
-}
-
-.navbar {
-    margin-top: 20px;
-    margin-left: auto;
-    margin-bottom: 40px;
-    font-family: 'Courier New', monospace;
-}
-
-.navbar ul {
-    font-family: 'Courier New', monospace;
-    font-size: 20px;
-    display: flex;
-    flex-direction: row;
-    flex-wrap: nowrap;
-    justify-content: space-between;
-    align-items: center;
-    gap: 1rem;
-}
-
 
 li {
     list-style: none;
@@ -90,6 +48,68 @@ li {
 
 li a {
     color: black;
+}
+
+h2 {
+    font-family: var(--font-mono);
+    font-size: 35px;
+}
+
+
+/* Shared navigation and page layout */
+
+.nav {
+    display: flex;
+    width: 100%;
+    padding: 1rem;
+    background-color: #0E162C;
+    border-radius: var(--radius-card);
+    box-sizing: border-box;
+}
+
+.navbar {
+    margin: 20px 0 15px auto;
+    font-family: var(--font-mono);
+    padding: 0 1rem;
+}
+
+.navbar ul {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    font-size: 20px;
+}
+
+.navbar a {
+    color: var(--color-text);
+    text-decoration: none;
+}
+
+.home-icon {
+    position: absolute;
+    top: 2rem;
+    left: 2rem;
+    display: inline-block;
+    color: var(--color-accent);
+    font-size: 24px;
+    font-weight: 900;
+    text-decoration: none;
+    transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.home-icon:hover {
+    color: var(--color-text);
+    transform: rotate(-10deg) scale(1.2);
+}
+
+.main-container {
+    display: flex;
+    flex-direction: column;
+    width: 80%;
+    padding: 1rem;
+    color: var(--color-text);
+    border-radius: var(--radius-card);
 }
 
 header {
@@ -101,72 +121,71 @@ header {
     margin-top: 20px;
 }
 
-.main-header {
-    font-family: 'Courier New', monospace;
-    font-weight: 800;
-    font-size: 30px;
-    margin-bottom: 10px;
+.button {
+    align-self: center;
+    margin: 10px 0;
+    padding: 1rem;
+    color: black;
+    background-color: var(--color-accent);
+    border-radius: var(--radius-card);
+    font-family: var(--font-mono);
+    font-weight: 700;
+    text-decoration: none;
 }
 
-.arrow {
-    font-size: 28px;
-    color: crimson;
+
+/* Home page */
+
+.main-header {
+    font-size: 80px;
+    margin-top: 100px;
 }
 
 .sub-header {
-    font-size: 80px;
+    margin-bottom: 10px;
+    font-family: var(--font-mono);
+    font-size: 30px;
+    font-weight: 800;
+    color: #C496FB;
+}
+
+.arrow {
+    color: var(--color-accent);
+    font-size: 28px;
 }
 
 .line {
     width: 180px;
     height: 2px;
-    background-color: crimson;
-    border: 0;
+    background-color: var(--color-accent);
 }
 
 .intro {
     width: 80%;
-    margin-top: 10px;
-    margin-bottom: 30px;
     max-width: 600px;
+    margin: 10px 0 30px;
     text-align: center;
 }
 
-.button {
-    font-family: 'Courier New', monospace;
-    background-color: crimson;
-    color: black;
-    align-self: center;
-    border-radius: 8px;
-    padding: 1rem;
-    top: 1rem;
-    margin-top: 10px;
-    margin-bottom: 10px;
-    text-decoration: none;
-}
 
-h2 {
-    font-family: 'Courier New', monospace;
-    font-size: 35px;
-}
-
+/* About page */
 
 .about-content {
     display: flex;
-    align-items: flex-start;
     justify-content: center;
+    align-items: flex-start;
     gap: 3rem;
     max-width: 1000px;
     margin: 2rem auto;
 }
 
 .headshot {
+    flex-shrink: 0;
     width: 260px;
     height: 320px;
     object-fit: cover;
-    border: 2px solid crimson;
-    border-radius: 8px;
-    flex-shrink: 0;
+    border: 2px solid var(--color-accent);
+    border-radius: var(--radius-card);
 }
 
 .about-text {
@@ -176,37 +195,63 @@ h2 {
 .about-text .intro {
     width: 100%;
     max-width: none;
-    text-align: left;
-    line-height: 1.6;
     margin: 0 0 1.25rem;
+    line-height: 1.6;
+    text-align: left;
 }
+
+
+/* Contact page layout */
 
 .contact-layout {
     display: grid;
-    grid-template-columns: 1fr 1fr; /* equal halves */
-    padding: 0 50px;
+    grid-template-columns: 1fr 1fr;
     gap: 40px;
+    padding: 0 50px;
 }
 
 .contact-left {
     display: flex;
     flex-direction: column;
-    justify-content: flex-start;
-    align-items: center;    
-    column-gap: 10px;
+    align-items: center;
     min-width: 0;
-
 }
+
+.contact-right {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.contact-header h1 {
+    width: 100%;
+    font-family: var(--font-mono);
+    font-size: 72px;
+    text-align: left;
+}
+
+.contact-header h1 span {
+    color: var(--color-accent);
+}
+
+.contact-text {
+    width: 100%;
+    font-size: 20px;
+    text-align: left;
+}
+
+
+/* Contact form */
 
 .my-form {
     box-sizing: border-box;
     width: 100%;
     margin-top: 20px;
     padding: 24px;
-    border: 2px solid crimson;
-    border-radius: 8px;
-    color: white;
-    background-color: #090f22;
+    color: var(--color-text);
+    background-color: var(--color-panel);
+    border: 2px solid var(--color-accent);
+    border-radius: var(--radius-card);
 }
 
 .side-by-side {
@@ -223,6 +268,11 @@ h2 {
     width: 100%;
 }
 
+.my-form label {
+    display: block;
+    margin-bottom: 8px;
+}
+
 .form-row-sm input,
 .form-row-lg input {
     box-sizing: border-box;
@@ -237,41 +287,37 @@ h2 {
     min-height: 120px;
     padding: 1rem;
     resize: vertical;
-    
 }
 
-.my-form input, .my-form textarea {
+.my-form input,
+.my-form textarea {
+    color: var(--color-text);
     background-color: #111b30;
-    color: white;
     border: 1px solid #52617a;
     border-radius: 6px;
+}
+
+.my-form input:focus,
+.my-form textarea:focus {
+    outline: 2px solid var(--color-accent);
+    outline-offset: 2px;
 }
 
 .my-form .button-type {
     width: 100%;
     margin: 10px 0;
     padding: 1rem;
-    border-radius: 8px;
-    background-color: crimson;
-    color: white;
-    font-family: 'Courier New', monospace;
+    color: var(--color-text);
+    background-color: var(--color-accent);
+    border-radius: var(--radius-card);
+    font-family: var(--font-mono);
     font-size: 18px;
     font-weight: 700;
     cursor: pointer;
 }
 
-.my-form input:focus,
-.my-form textarea:focus {
-    outline: 2px solid crimson;
-    outline-offset: 2px;
 
-}
-
-.my-form label {
-    display: block;
-    margin-bottom: 8px;
-}
-
+/* Contact links */
 
 .contact-links {
     width: 100%;
@@ -279,11 +325,8 @@ h2 {
 
 .nav-links ul {
     display: flex;
-    flex-direction: row;
     gap: 15px;
     margin-top: 20px;
-    padding: 0;
-    list-style: none;
 }
 
 .nav-links li {
@@ -292,64 +335,39 @@ h2 {
 
 .nav-links a {
     display: flex;
-    align-items: flex-start;
     justify-content: center;
-    gap: 15px; /* space between icon and text */
+    align-items: flex-start;
+    gap: 15px;
     padding: 12px;
-    border: 2px solid crimson;
-    border-radius: 8px;
-
-    color: white;
-    text-decoration: none;
-    font-family: 'Courier New', monospace;
+    color: var(--color-text);
+    border: 2px solid var(--color-accent);
+    border-radius: var(--radius-card);
+    font-family: var(--font-mono);
     font-size: 20px;
+    text-decoration: none;
+}
+
+.nav-links a:hover,
+.nav-links a:focus-visible {
+    color: black;
+    background-color: var(--color-accent);
 }
 
 .nav-links img {
     width: 22px;
     height: 22px;
     filter: invert(1);
-    
-}
-
-.nav-links a:hover,
-.nav-links a:focus-visible {
-    background-color: crimson;
-    color: black;
 }
 
 
-.contact-right {
-    display: flex;
-    align-items: center;
-    justify-content: center;
-
-}
-
-.contact-header h1 {
-    font-family: 'Courier New', monospace;
-    font-size: 72px;
-    text-align: left;
-    width: 100%;
-}
-
-.contact-header h1 span {
-    color: crimson;
-}
-
-.contact-text {
-    width: 100%;
-    text-align: left;
-    font-family: Arial, Helvetica, sans-serif;
-    font-size: 20px;
-}
+/* Milo and his thought bubble */
 
 .milo-container {
     position: fixed;
-    bottom: -20px;
     right: 20px;
-    width: 150px;
+    bottom: -20px;
     z-index: 10;
+    width: 150px;
 }
 
 .milo {
@@ -358,6 +376,7 @@ h2 {
     height: auto;
 }
 
+/* Visually hide the checkbox while keeping it keyboard accessible. */
 .milo-toggle {
     position: absolute;
     width: 1px;
@@ -373,18 +392,18 @@ h2 {
 }
 
 .milo-bubble {
-    display: none;
     position: absolute;
-    bottom: calc(100% + 15px);
     right: 0;
+    bottom: calc(100% + 15px);
+    display: none;
     width: 150px;
     padding: 15px;
-    background: white;
-    color: #090f22;
+    color: var(--color-panel);
+    background-color: white;
     border-radius: 40px;
-    text-align: center;
-    font-size: 14px;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.2);
+    font-size: 14px;
+    text-align: center;
 }
 
 .milo-toggle:checked ~ .milo-bubble {
@@ -392,60 +411,294 @@ h2 {
 }
 
 .milo-toggle:focus-visible + .milo-label {
-    outline: 2px solid crimson;
+    outline: 2px solid var(--color-accent);
     outline-offset: 4px;
-    border-radius: 8px;
+    border-radius: var(--radius-card);
 }
 
-/* Thought cloud dots */
 .milo-bubble::before,
 .milo-bubble::after {
-    content: "";
     position: absolute;
-    background: white;
+    background-color: white;
     border-radius: 50%;
+    content: "";
 }
 
 .milo-bubble::before {
+    right: 35px;
+    bottom: -18px;
     width: 14px;
     height: 14px;
-    bottom: -18px;
-    right: 35px;
 }
 
 .milo-bubble::after {
+    right: 28px;
+    bottom: -30px;
     width: 8px;
     height: 8px;
-    bottom: -30px;
-    right: 28px;
+}
+
+
+/* Shared capstone and project cards */
+
+.capstone-card,
+.project-card {
+    padding: 1rem;
+    background-color: var(--color-card);
+    border: 2px solid var(--color-accent);
+    border-radius: var(--radius-card);
+}
+
+
+/* Capstone page */
+
+.capstone-grid,
+.capstone-grid-one,
+.capstone-grid-two {
+    display: grid;
+    gap: var(--gap-grid);
+}
+
+/* Opening section with the introduction and app screenshot. */
+.capstone-grid {
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    margin-top: 50px;
+    margin-bottom: 20px;
+}
+
+.capstone-link {
+    display: inline-block;
+    margin-top: 24px;
+    font-weight: 700;
+}
+
+.capstone-button {
+    display: inline-block;
+    margin-top: 0.75rem;
+    color: #80DAE2;
+    text-decoration: none;
+    font-weight: 700;
+}
+
+.capstone-image img {
+    display: block;
+    margin-inline: auto;
+    max-width: 180px;
+    height: auto;
+    border: 2px solid rgb(54, 0, 54);
+    border-radius: var(--radius-card);
+}
+
+/* Headers */
+.capstone-subheader-one {
+    font-family: var(--font-body);
+    font-size: 20px;
+    color: #CFA7FA;
+    padding: 5px;
+}
+
+.capstone-header {
+    font-family: var(--font-mono);
+    font-size: 40px;
+    padding: 5px;
+}
+
+.capstone-subheader {
+    font-family: var(--font-body);
+    font-size: 20px;
+    color: #9BFFFF;
+    padding: 5px;
+}
+
+.capstone-intro {
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height:1.5;
+    padding: 5px;
+}
+
+.capstone-intro-one {
+    font-family: var(--font-body);
+    font-size: 18px;
+    text-align: center;
+    line-height:1.5;
+    padding: 5px;
+}
+
+.capstone-title {
+    font-family: var(--font-mono);
+    font-size: 40px;
+    padding: 5px;
+}
+
+/* Self-Assessment Section */
+.capstone-grid {
+    grid-template-columns: 1fr 1fr;
+    margin-top: 50px;
+    width: min(960px, calc(100% - 2rem));
+    margin-inline: auto;
+}
+
+/* Shared grid styling */
+
+.capstone-grid-one,
+.capstone-grid-two {
+    display: grid;
+    max-width: 1000px;
+    width: 90%;
+    margin-inline: auto;
+    gap: 1.25rem;
+}
+
+/* Three enhancement cards */
+
+.capstone-grid-one {
+    grid-template-columns: repeat(3, 1fr);
+    margin-top: 2rem;
+}
+
+/* Code review and source code */
+
+.capstone-grid-two {
+    grid-template-columns: repeat(2, 1fr);
+    margin-top: 1.25rem;
+    margin-bottom: 4rem;
+}
+
+/* Technology badges */
+
+.capstone-technologies {
+    justify-content: center;
+    margin-block: 1.5rem;
+}
+
+/* GitHub links */
+
+.capstone-code-links {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1.5rem;
 }
 
 
 
+/* Projects page */
 
-/* Mobile */
+.project-card {
+    margin-bottom: 20px;
+}
+
+/* Narrative Pages */
+
+.enhancement-card {
+    width: 90%;
+    max-width: 950px;
+    box-sizing: border-box;
+    margin: 2rem auto;
+    padding: 2rem;
+    background: rgba(28, 16, 45, 0.85);
+    border: 1px solid rgba(183, 123, 255, 0.3);
+    border-radius: var(--radius-card, 16px);
+    color: #f5f0ff;
+}
+
+.tech-stack {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.6rem;
+    margin-block: 1rem;
+}
+
+.tech-stack span {
+    background: rgba(168, 85, 247, 0.15);
+    color: #d8b4fe;
+    padding: 0.4rem 0.9rem;
+    border-radius: 20px;
+    font-size: 0.85rem;
+}
+
+.narrative {
+    margin-block: 1.5rem;
+    border-top: 1px solid #493160;
+    border-bottom: 1px solid #493160;
+    padding-block: 1rem;
+}
+
+.narrative summary {
+    cursor: pointer;
+    color: #d8b4fe;
+    font-weight: 600;
+}
+
+.narrative summary:hover {
+    color: #ffffff;
+}
+
+.narrative-content {
+    max-width: 80ch;
+    margin-inline: auto;
+    padding: 1.5rem;
+    text-align: left;
+    color: #e5dff0;
+}
+
+.narrative-content h3 {
+    color: #c084fc;
+    margin-top: 2rem;
+    margin-bottom: 1rem;
+    font-size: 1.3rem;
+}
+
+.narrative-content h4 {
+    color: #d8b4fe;
+    font-size: 1.15rem;
+    font-weight: 600;
+    margin-top: 1.8rem;
+    margin-bottom: 1rem;
+}
+
+.narrative-content p {
+    margin-top: 0;
+    margin-bottom: 1.25rem;
+    line-height: 1.8;
+    font-size: 1rem;
+}
+
+.narrative-content strong {
+    color: #d8b4fe;
+    font-weight: 600;
+}
+
+/* Responsive layout */
+
+@media (max-width: 768px) {
+
+    .capstone-grid-one,
+    .capstone-grid-two {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+/* Mobile layout */
+
 @media (max-width: 600px) {
     .home-icon {
         position: static;
     }
 
-    body {
-        flex-direction: column;
-        align-items: center;
-    }
-
-
-    .main-header, .sub-header {
-        text-align: center;
+    .main-header,
+    .sub-header {
         width: 100%;
+        text-align: center;
     }
 
     .about-content {
         flex-direction: column;
         align-items: center;
         gap: 1.5rem;
-        margin-left: 20px;
-        margin-right: 20px;
+        margin-inline: 20px;
     }
 
     .headshot {
@@ -477,8 +730,6 @@ h2 {
     }
 
     .milo {
-    width: 90px;
-    right: 10px;
-    bottom: -12px;
-}
+        width: 90px;
+    }
 }

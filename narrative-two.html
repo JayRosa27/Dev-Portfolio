@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="css/style.css">
+    <title>Algorithms & Data Structures Narrative</title>
+</head>
+<body>
+<a href="index.html" class="home-icon" aria-label="Home">Jay Rosales.</a>
+
+<div class="nav">        
+    <nav class="navbar">
+        <ul>
+            <li><a href="about.html">About</a></li>
+            <li><a href="capstone.html">Capstone</a></li>
+            <li><a href="projects.html">Projects</a></li>            
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+    </nav>
+</div>
+<section class="enhancement-card">
+    
+    <h2>Algorithms & Data Structures</h2>
+
+    <div class="tech-stack">
+        <span>Java</span>
+        <span>ArrayList</span>
+        <span>Sorting</span>
+        <span>Data Filtering</span>
+        <span>Big O Notation</span>
+    </div>
+
+    <p>
+        This enhancement focused on transforming weight measurements
+        into meaningful insights through chronological sorting,
+        date-range filtering, measurement-unit conversion, and
+        statistical calculations.
+    </p>
+
+    <details class="narrative">
+        <summary>Read Full Narrative</summary>
+
+<div class="narrative-content">
+
+    <h3>Artifact Description</h3>
+
+    <p>
+        The artifact I selected for the Algorithms and Data Structures category is a Weight Tracking Mobile Application that I originally developed in February 2026 during CS 360, Mobile Architecture and Programming, at Southern New Hampshire University. The application was developed using Java, XML, SQLite, and Android Studio. Its original functionality allowed users to create an account, establish personal weight goals, and record, retrieve, update, and delete individual weight measurements.
+    </p>
+
+    <p>
+        During my Computer Science Capstone, I enhanced the application by implementing algorithms and data structures that allowed users to gain a better understanding of their weight progress. These enhancements included date-range filtering, chronological sorting, measurement-unit conversion, average weight calculations, weight-change calculations, and graphical visualization of historical measurements.
+    </p>
+
+    <h3>Justification for Inclusion</h3>
+
+    <p>
+        I selected this artifact for the Algorithms and Data Structures category because it provided me with an opportunity to apply fundamental computer science concepts to a practical problem while improving the application's overall functionality and user experience.
+    </p>
+
+    <p>
+        One of the limitations I identified within my original application was that although users could record their weight and review previous entries, they were unable to easily interpret their overall progress. I wanted to provide users with a bigger picture of their weight-tracking journey through visual representations and meaningful calculations. I believe that being able to visually interpret progress can provide users with additional motivation to remain consistent and continue working toward their personal goals.
+    </p>
+
+    <p>
+        To accomplish this, I implemented a dedicated weight analysis class responsible for processing collections of weight measurements and calculating meaningful statistics. I utilized ArrayLists to dynamically store and organize weight entries, allowing the application to accommodate different amounts of information as users continued recording their measurements. I also implemented chronological sorting using Java's Comparator functionality to ensure that measurements were processed according to their recorded dates.
+    </p>
+
+    <p>
+        Another significant enhancement involved implementing date-range filtering, which allows users to evaluate their progress within a specified period. This provides users with greater flexibility when reviewing their information and allows them to identify changes that may have occurred over several days, weeks, or months.
+    </p>
+
+    <p>
+        Additionally, I implemented measurement-unit conversion to ensure that calculations remained accurate when users recorded their weight using both pounds and kilograms. I developed an incremental averaging algorithm to calculate average weight and implemented a weight-change calculation that determines the difference between the earliest and latest measurements within a selected date range.
+    </p>
+
+    <p>
+        I also explored the possibility of incorporating future-weight projections using linear regression. My intention behind this feature was to provide users with an estimate of how their weight could progress over time based on their historical measurements. I wanted users to gain a better understanding of how long their progress could potentially take and provide additional encouragement to remain consistent with their goals. Although I explored the mathematical implementation of this feature, integrating future-weight projections into the application's interface remains a planned enhancement.
+    </p>
+
+    <p>
+        These improvements demonstrate my ability to select appropriate data structures, implement mathematical algorithms, evaluate computational efficiency, and develop computing solutions that transform stored information into meaningful results.
+    </p>
+
+    <h3>Reflection on the Enhancement Process</h3>
+
+    <p>
+        One of the most valuable aspects of completing this enhancement was the opportunity to revisit concepts I had learned throughout previous computer science and mathematics courses. I wanted to develop a deeper understanding of how information is stored, how different data structures can be utilized, and how information progresses through an algorithm to produce a calculated result.
+    </p>
+
+    <p>
+        Throughout this process, I revisited concepts such as ArrayLists, chronological sorting, filtering, statistical calculations, linear regression, and Big O notation. Applying these concepts to an application I had previously developed helped me better understand their practical applications and how they contribute to the efficiency and functionality of software.
+    </p>
+
+    <p>
+        One of the most challenging aspects of this enhancement was determining how to calculate average weight accurately and how much historical information would be necessary to support meaningful future-weight projections. Initially, calculating an average appeared to be a relatively straightforward mathematical process. However, as I began evaluating different scenarios, I realized that several factors needed to be considered before performing these calculations.
+    </p>
+
+    <p>
+        For example, a user may have only one recorded measurement, multiple measurements recorded on the same date, measurements recorded using different units, or no measurements within a selected date range. Each of these scenarios required me to consider how the application should process the available information and communicate the results to the user.
+    </p>
+
+    <p>
+        Through this experience, I developed a greater understanding of the importance of handling edge cases. I learned that an algorithm should account for situations where insufficient information is available to produce a meaningful result. For instance, calculating an average using one measurement is possible, but determining a weight change over time requires measurements recorded on different dates. Similarly, generating a future-weight projection requires sufficient historical information to establish a meaningful trend.
+    </p>
+
+    <p>
+        Another challenge involved determining how to organize information efficiently before performing calculations. I learned that the way information is stored and arranged can directly affect the accuracy and efficiency of an algorithm. Implementing chronological sorting and measurement-unit normalization reinforced the importance of preparing information appropriately before attempting to analyze it.
+    </p>
+
+    <p>
+        I also gained a greater appreciation for Big O notation throughout this enhancement. Although I am continuing to develop my understanding of computational complexity, I have gained a better perspective on how the number of operations an algorithm performs can affect its efficiency as the amount of information increases. For example, I learned that filtering measurements requires examining each entry, resulting in a time complexity of O(n), while chronological sorting generally has a worst-case time complexity of O(n log n).
+    </p>
+
+    <p>
+        Understanding these differences allowed me to become more intentional about how I selected data structures and approached problem-solving. It also encouraged me to consider how the application would perform as users accumulated larger amounts of historical information.
+    </p>
+
+    <p>
+        The feedback I received from my instructor recognized the improvements I made through date-range filtering, chronological sorting, measurement-unit conversion, and weight analysis. My instructor also acknowledged my explanation of algorithmic complexity and the testing I performed using known values, mixed measurement units, and empty date ranges.
+    </p>
+
+    <p>
+        Additionally, my instructor recommended expanding automated testing, documenting how the application handles larger datasets, and clarifying the development status of the future-weight projection feature. After reviewing this feedback, I revised my narrative to distinguish between completed functionality and planned enhancements. This experience reinforced the importance of accurately communicating the current capabilities and limitations of a software application to stakeholders and other developers.
+    </p>
+
+    <p>
+        The feedback also encouraged me to consider how the application could be tested more extensively as the amount of stored information increases. Expanding automated testing and evaluating larger datasets remain areas for future improvement. Implementing additional automated tests would allow me to verify the accuracy of calculations more consistently and identify potential issues when modifications are introduced.
+    </p>
+
+    <p>
+        Overall, this enhancement strengthened my analytical thinking and problem-solving abilities. It helped me recognize that developing an effective algorithm requires an understanding of the information being processed, the limitations of the available data, and the computational resources required to produce accurate results. I also developed a greater appreciation for the relationship between mathematical concepts and software engineering.
+    </p>
+
+    <h3>Course Outcomes</h3>
+
+    <p>
+        Through this enhancement, I believe I fully demonstrated
+        <strong>Course Outcome Three</strong>
+        by designing and evaluating computing solutions using algorithmic principles, mathematical techniques, and appropriate data structures. I considered the trade-offs associated with computational efficiency, memory utilization, data accuracy, and implementation complexity while developing solutions that addressed the application's limitations.
+    </p>
+
+    <p>
+        I also believe I fully demonstrated
+        <strong>Course Outcome Four</strong>
+        by implementing appropriate computing techniques and tools, including ArrayLists, chronological sorting, date-range filtering, measurement-unit normalization, and incremental averaging. These enhancements improved the application's functionality and provided users with a more meaningful way to evaluate their progress.
+    </p>
+
+    <p>
+        I partially demonstrated <strong>Course Outcome Two</strong>
+        through the graphical representation of historical measurements, documentation of algorithmic complexity, and communication of the application's capabilities and limitations. I also partially addressed <strong>Course Outcome Five</strong>
+        through input validation, defensive programming, and the preservation of original weight measurements during mathematical calculations.
+    </p>
+
+    <p>
+        Although incorporating instructor feedback provided an opportunity to consider another individual's perspective, <strong>Course Outcome One</strong>
+        was not fully demonstrated through this enhancement because the development process was primarily completed independently. Expanding automated testing and evaluating larger datasets are additional opportunities to strengthen my ability to evaluate the reliability and efficiency of computing solutions.
+    </p>
+
+</div>
+    </details>
+
+    <a href="capstone.html" class="capstone-button">← Return to Capstone Project</a>
+</section>
+    
+</body>
+</html>
